@@ -7,17 +7,12 @@ else:
 
 
 
-
-
 ##age majour et minour 
 ag = int(input("your age :"))
-
 if ag>=18 :
     print("majour ")
 else:
     print("minour ")
-
-
 
 
 
@@ -33,6 +28,4 @@ elif note >= 14:
 #condition et la contraire 
 nt = 14
 print(nt>= 0 and nt <= 20 )     
-
-
 print(nt < 0 or nt > 20  )
